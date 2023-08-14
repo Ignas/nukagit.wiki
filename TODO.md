@@ -1,0 +1,10 @@
+- Do the actual DFS implementation backed by minio and mysql
+- Grpc Helpers
+- Create Repository Grpc Command
+- Implement RepositoryCache implementation for DFS repositories
+  - guava?
+- Add a CLI sub-command that uses GRPC interface
+  - java -jar nukagit.jar manage create_user and so on, or maybe a separate jar in a sub-project
+- Figure out access controls
+- Packer image builds
+- Automated github Container builds and jar builds
