@@ -1,4 +1,7 @@
 - Do the actual DFS implementation backed by minio and mysql
+  - commit pack implementation
+  - minio backed stream reader and writer
+    - maybe an abstraction that handles a shared in-memory cache for blocks being written/retrieved
 - Grpc Helpers
 - Create Repository Grpc Command
 - Implement RepositoryCache implementation for DFS repositories
@@ -6,5 +9,14 @@
 - Add a CLI sub-command that uses GRPC interface
   - java -jar nukagit.jar manage create_user and so on, or maybe a separate jar in a sub-project
 - Figure out access controls
+  - create user call with key upload and storage in the database
+  - reconfigure ssh server when keys are added/removed
+  - figure out how to use all the keys to different users even though they are for the same username (can I find out which key was used to authenticate a session??)
+  - develop a simple access model based on ordered ref/branch matchers
+    - extract all the refs being modified and types of modification (force push or not) for each ref
+    - store rules in the database per repository
 - Packer image builds
 - Automated github Container builds and jar builds
+- Terraform
+  - for the most basic setup (single note minio, single node mysql, single node nukagit), this should get me to figure out secret management, packer images, minio configuration and any other things I find out along the way
+  - for the 2 region setup, so proper networking to allow regions to see each other, geodns load balancer, minio and mysql replication strategies)
