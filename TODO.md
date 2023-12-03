@@ -1,5 +1,3 @@
-- Make grpc port configurable
-- Make tests allocate random ports for ssh and grpc
 - Grpc Helpers
 - Create Repository Grpc Command
 - Implement RepositoryCache implementation for DFS repositories
