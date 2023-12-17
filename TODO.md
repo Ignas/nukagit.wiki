@@ -1,7 +1,5 @@
 - Implement RepositoryCache implementation for DFS repositories
   - guava?
-- Add a CLI sub-command that uses GRPC interface
-  - java -jar nukagit.jar manage create_user and so on, or maybe a separate jar in a sub-project
 - Figure out access controls
   - figure out how to use all the keys to different users even though they are for the same username (can I find out which key was used to authenticate a session??)
   - develop a simple access model based on ordered ref/branch matchers
@@ -12,3 +10,5 @@
 - Terraform
   - for the most basic setup (single note minio, single node mysql, single node nukagit), this should get me to figure out secret management, packer images, minio configuration and any other things I find out along the way
   - for the 2 region setup, so proper networking to allow regions to see each other, geodns load balancer, minio and mysql replication strategies)
+- Add a CLI sub-command that uses GRPC interface
+  - java -jar nukagit.jar manage create_user and so on, or maybe a separate jar in a sub-project
