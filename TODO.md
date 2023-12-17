@@ -1,7 +1,6 @@
 - Implement RepositoryCache implementation for DFS repositories
   - guava?
 - Figure out access controls
-  - figure out how to use all the keys to different users even though they are for the same username (can I find out which key was used to authenticate a session??)
   - develop a simple access model based on ordered ref/branch matchers
     - extract all the refs being modified and types of modification (force push or not) for each ref
     - store rules in the database per repository
