@@ -9,5 +9,6 @@
 - Terraform
   - for the most basic setup (single note minio, single node mysql, single node nukagit), this should get me to figure out secret management, packer images, minio configuration and any other things I find out along the way
   - for the 2 region setup, so proper networking to allow regions to see each other, geodns load balancer, minio and mysql replication strategies)
-- Add a CLI sub-command that uses GRPC interface
-  - java -jar nukagit.jar manage create_user and so on, or maybe a separate jar in a sub-project
+- Figure out a secure way of exposing admin grpc with a fixed password/token
+  - add support for an auth token as part of cli config
+    - add cli config so you don't have to pass token and server url every time
